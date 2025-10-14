@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Welfare Trust - Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="form-container">
+        <div class="header">
+            <img src="https://www.saylaniwelfare.com/static/media/logo.22bf709605809177256c.png" alt="Saylani Logo">
+            <h2>SMIT Admission Form</h2>
+            <p>Saylani Mass IT Training Program</p>
+        </div>
+
+        <form id="admissionForm">
+            <!-- Personal Information -->
+            <label for="fullName">Full Name</label>
+            <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+            <label for="fatherName">Father's Name</label>
+            <input type="text" id="fatherName" placeholder="Enter your father's name" required>
+
+            <label for="cnic">CNIC Number</label>
+            <input type="text" id="cnic" placeholder="42201-1234567-8" pattern="\d{5}-\d{7}-\d{1}" required>
+
+            <label for="phone">Mobile Number</label>
+            <input type="tel" id="phone" placeholder="0300-1234567" required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" required>
+
+            <label for="gender">Gender</label>
+            <select id="gender" required>
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+
+            <!-- Address -->
+            <label for="city">City</label>
+            <select id="city" required>
+                <option value="">Select City</option>
+                <option value="Karachi">Karachi</option>
+                <option value="Lahore">Lahore</option>
+                <option value="Islamabad">Islamabad</option>
+                <option value="Faisalabad">Faisalabad</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label for="address">Full Address</label>
+            <textarea id="address" rows="3" placeholder="Enter your complete address" required></textarea>
+
+            <!-- Academic Information -->
+            <label for="qualification">Last Qualification</label>
+            <input type="text" id="qualification" placeholder="e.g., Intermediate, Bachelor's in CS" required>
+            
+            <label for="course">Select Course</label>
+            <select id="course" required>
+                <option value="">Select a Course</option>
+                <option value="Web and Mobile App Development">Web and Mobile App Development</option>
+                <option value="Graphic Designing">Graphic Designing</option>
+                <option value="Video Animation">Video Animation</option>
+                <option value="AI and Chatbot Development">AI and Chatbot Development</option>
+            </select>
+
+           
+            <button type="submit" id="submitBtn">Submit Application</button>
+
+            <div id="loading" class="hidden">Submitting...</div>
+            <div id="successMessage" class="hidden">Application Submitted Successfully!</div>
+        </form>
+    </div>
+    <div id="admissionCard">
+  <h2>Admission Card</h2>
+  <p><strong>Full Name:</strong> <span id="cardFullName"></span></p>
+  <p><strong>Father Name:</strong> <span id="cardFatherName"></span></p>
+  <p><strong>CNIC:</strong> <span id="cardCnic"></span></p>
+  <p><strong>Phone:</strong> <span id="cardPhone"></span></p>
+  <p><strong>Email:</strong> <span id="cardEmail"></span></p>
+  <p><strong>Date of Birth:</strong> <span id="cardDob"></span></p>
+  <p><strong>Gender:</strong> <span id="cardGender"></span></p>
+  <p><strong>City:</strong> <span id="cardCity"></span></p>
+  <p><strong>Address:</strong> <span id="cardAddress"></span></p>
+  <p><strong>Qualification:</strong> <span id="cardQualification"></span></p>
+  <p><strong>Course:</strong> <span id="cardCourse"></span></p>
+</div>
+
+
+    
+        <script type="module" src="app.js"></script>
+
+
+</body>
+</html>

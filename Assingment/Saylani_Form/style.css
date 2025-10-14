@@ -1,0 +1,131 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.form-container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.header img {
+    width: 200px;
+    margin-bottom: 10px;
+}
+
+.header h2 {
+    margin: 0;
+    color: #006633; /* Saylani Green */
+}
+
+.header p {
+    margin: 5px 0 0;
+    color: #555;
+}
+
+#admissionForm {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #006633;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="file"] {
+    padding: 10px 0;
+}
+
+button {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #006633;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #004d26;
+}
+
+.hidden {
+    display: none;
+}
+
+#loading, #successMessage {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#loading {
+    color: #555;
+}
+
+#successMessage {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+#admissionCard{
+     display: none;
+border-radius: 7px;
+height: 60vh;
+width: 80vh;
+/* display: flex; */
+justify-content: center;
+align-items: center;
+text-align: center;
+border: 5px, solid #555;
+    background-color: rgb(90, 255, 153);
+
+}
